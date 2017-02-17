@@ -8,6 +8,7 @@ J'ai un certain nombre de choix que je respecterai dans la mesure du possible es
 Le site utilise html5 +  css3 pour l'affichage et php4.
 ## style de programmation
 architecture MVC
+
 Programmation orientée objets
 ## Nom des fichiers et dossiers
 Pour éviter les problèmes, les paramètres, nom de fichiers et de dossiers sont en minuscules sans espace ni caractère accentué
