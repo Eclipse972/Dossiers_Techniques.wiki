@@ -41,3 +41,8 @@ L'objet support contient le minimum d'information à connaitre sur le support.
 ### Constructeur Support($nom, $pti_nom, $dossier, $du  = 'du ', $le = 'le ')
 
 Remarque: J'ai pris le parti de ne stocker que les données indispensables. Les autres données sont générées à la volée grâce à des scripts.
+
+## Scripts dans le dossier du support
+- creation_menu.php
+- nomenclature.php
+Remarque: Peut être que ces scripts devraient être intégrés comme méthode de la classe support
