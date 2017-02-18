@@ -1,5 +1,5 @@
-# Les feuille de style
+# Les feuilles de style
 
-# les scripts
+# Les scripts
 
-# les images
+# Les images
