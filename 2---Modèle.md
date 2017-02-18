@@ -3,7 +3,7 @@ Fichier: classe_menu.php
 
 Le menu est afficher sur la gauche dans la page dans la balise nav. Il n'est que sur deux niveaux car j'estime qu'il n'y a pas besoin de plus.
 
-## les variables
+## Les variables
 - dossier: dossier du support
 - T_item: tableau associatif de la forme identifiant => texte pour les items des deux niveaux
 - T_page: tableau associatif de la forme identifiant => page pour la page associée à chaque identifiant. C'est le script qui sera lancé lorsqu'on appuie sur le texte du menu.
@@ -13,7 +13,7 @@ Le menu est afficher sur la gauche dans la page dans la balise nav. Il n'est que
 Les quatre dernières variables utilisent la numérotation de Sosa-Stradonitz qui permet d'avoir une numéro unique pour repérer chaque noeud dans un arbre binaire. De plus tout arbre peut être transformé en arbre binaire. Ces deux propriété permettent d'avoir un identifiant pour chaque noeud de n'importe quel arbre.
 
 
-## les méthodes
+## Les méthodes
 ### Constructeur: Menu($dossier)
 $dossier: dossier du support dans lequel se trouve le script qui va construire le menu.
 Les tableaux sont vidés et les identifiants id_item_courant initialisé.
@@ -27,7 +27,21 @@ Ensuite le script creation_menu.php est chargé. C'est lui qui rempli les tablea
 
 ### Afficher_sous_menu($id_racine,$id_item_selectionne)
 # Classe support
-## les variables
-## les méthodes
+Fichier: classe_support.php
+L'objet support contient le miimum d'information à connaitre sur le support.
+## Les variables
+nom: nom complet du support
+
+pti_nom: nom raccourci utilisable comme nom de fichier (pas de caractère accentué, ni d'espace, ...)
+
+image: image du support qui sera entre autre comme logo dans chaque page du dossier technique du support.
+
+dossier: dossier ou se trouve tout les script et autres fichier de ce suppory.
+
+du: Contient le texte pour l'article; Si le support est du  genre féminin il contient "de la ". Si le support commence par une voyelle il contient "de '". Cette variable utilisée dans le titre du dossier technique.
+
+le: analogue à la variable du.
+
+## Les méthodes
 ### Constructeur
 
