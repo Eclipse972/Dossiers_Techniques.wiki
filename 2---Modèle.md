@@ -28,20 +28,16 @@ Ensuite le script creation_menu.php est chargé. C'est lui qui rempli les tablea
 ### Afficher_sous_menu($id_racine,$id_item_selectionne)
 # Classe support
 Fichier: classe_support.php
-L'objet support contient le miimum d'information à connaitre sur le support.
+L'objet support contient le minimum d'information à connaitre sur le support.
 ## Les variables
-nom: nom complet du support
-
-pti_nom: nom raccourci utilisable comme nom de fichier (pas de caractère accentué, ni d'espace, ...)
-
-image: image du support qui sera entre autre comme logo dans chaque page du dossier technique du support.
-
-dossier: dossier ou se trouve tout les script et autres fichier de ce suppory.
-
-du: Contient le texte pour l'article; Si le support est du  genre féminin il contient "de la ". Si le support commence par une voyelle il contient "de '". Cette variable utilisée dans le titre du dossier technique.
-
-le: analogue à la variable du.
+- nom: nom complet du support
+- pti_nom: nom raccourci utilisable comme nom de fichier (pas de caractère accentué, ni d'espace, ...)
+- image: image du support qui sera entre autre comme logo dans chaque page du dossier technique du support.
+- dossier: dossier ou se trouve tout les script et autres fichier de ce suppory.
+- du: Contient le texte pour l'article du. Si le support est du genre féminin il contient "de la ". Si le support commence par une voyelle il contient "de '". Cette variable utilisée dans le titre du dossier technique.
+- le: analogue à la variable du.
 
 ## Les méthodes
-### Constructeur
+### Constructeur Support($nom, $pti_nom, $dossier, $du  = 'du ', $le = 'le ')
 
+Remarque: J'ai pris le parti de ne stocker que les données indispensables. Les autres données sont générées à la volée grâce à des scripts.
