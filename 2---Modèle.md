@@ -36,13 +36,24 @@ L'objet support contient le minimum d'information à connaitre sur le support.
 - dossier: dossier ou se trouve tout les script et autres fichier de ce suppory.
 - du: Contient le texte pour l'article du. Si le support est du genre féminin il contient "de la ". Si le support commence par une voyelle il contient "de '". Cette variable utilisée dans le titre du dossier technique.
 - le: analogue à la variable du.
+- menu: menu associé au support. Voir la classe menu.
 
 ## Les méthodes
 ### Constructeur Support($nom, $pti_nom, $dossier, $du  = 'du ', $le = 'le ')
+les paramètres
+- nom: nom du support
+- pti_nom: nom du support compatible avec un nom de fichier. Il doit être court sans espace et se limite au chifres et aux lettres.
+- dossier: nom du dossier uù se trouvent tous les fichiers relatifs au support.
+- du: article "de" du support. Sa valeur par défaut est 'du '.
+- le: article "le" du support. Sa valeur par défaut est  = 'le '.
 
-Remarque: J'ai pris le parti de ne stocker que les données indispensables. Les autres données sont générées à la volée grâce à des scripts.
+### Afficher_dessin_densemble()
+### Afficher_eclate()
+### Afficher_menu()
+### Image()
+### Titre()
+### Execute($script)
+### Afficher_nomenclature()
+### Page_existe($id)
 
-## Scripts dans le dossier du support
-- creation_menu.php
-- nomenclature.php
-Remarque: Peut être que ces scripts devraient être intégrés comme méthode de la classe support
+Remarque: J'ai pris le parti de ne stocker que les données indispensables. Les autres données sont générées à la volée grâce à des scripts. Ces scripts sont stockés dans le répertoire du support.
