@@ -1,8 +1,7 @@
-Chaque support a son propre dossier dans le dossier Supports
+Chaque support a son propre dossier dans le dossier Supports. Cette partie ne fait que décrire le dossier support. La création d'un support de A à Z fera l’objet du chapitre suivant.
 
-# Créer un support
 ## les répertoires
-Chaque dossier a son propre répertoire qui contient lui-même deux sous répertoire: image et fichier
+Chaque dossier a son propre répertoire qui contient lui-même deux sous répertoire: image. et fichier
 ## La mise en situation
 cette page est obligatoire et dois s'appeler MES.php. Elle peut malgré tout une page entièrement rédigé en HTML mais doit garder l'extension php.
 ## le menu
