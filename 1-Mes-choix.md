@@ -1,5 +1,5 @@
 # Langages
-Le site utilise html5 + css3 pour l'affichage et php4.
+Le site utilise html5 + css3 pour l'affichage et php4. Je n'utilise pas javascript mais cela pourrait venir avec l'utilisation des animations.
 # Style de programmation
 architecture MVC
 
