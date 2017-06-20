@@ -7,4 +7,11 @@ Programmation orientée objets
 # Nom des fichiers et dossiers
 Pour éviter les problèmes, les paramètres, nom de fichiers et de dossiers sont en minuscules sans espace ni caractère accentué.
 
-# hébergement chez free
+# Hébergement chez free
+Free offre 10 Go pour toutes les pages de mon site
+
+# Formats des fichiers
+## E-Drawing
+Ce format est plus léger que le format SolidWorks. De plus je demande de refaire certaines pièces​. Ça évite que la pièce SW soit téléchargée.
+## png
+C'est un forma d'image libre contrairement au jpeg.
