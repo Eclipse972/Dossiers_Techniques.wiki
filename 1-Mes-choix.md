@@ -11,7 +11,7 @@ Pour éviter les problèmes, les paramètres, nom de fichiers et de dossiers son
 Free offre 10 Go pour toutes les pages de mon site
 
 # Formats des fichiers
-## E-Drawing
+## eDrawing
 Ce format est plus léger que le format SolidWorks. De plus je demande de refaire certaines pièces​. Ça évite que la pièce SW soit téléchargée.
 ## png
 C'est un forma d'image libre contrairement au jpeg.
