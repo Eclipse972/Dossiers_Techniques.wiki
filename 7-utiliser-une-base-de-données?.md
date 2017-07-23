@@ -1,0 +1,1 @@
+N'ayant qu'une douzaine de supports j'ai choisi de ne pas utiliser de base de données pour le moment. J'apprends d'abord html5, CSS3 et php.
