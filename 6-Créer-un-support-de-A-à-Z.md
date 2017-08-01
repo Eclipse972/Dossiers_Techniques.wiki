@@ -15,3 +15,6 @@ Pour la version actuelle voici la listes des choses que le site peut gérer:
 Les futures fonctionnalités
 diagramme A0
 les classes d'équivalence
+
+# Utilisation d'une base de données
+Jusqu'à présent chaque support avait des fichier de configuration  comme par exemple le menu et la nomenclature. Avec une base de données ces fichiers disparaîtront et la majorité des information seront inscrites dans ma base de données. La maintenance et la création du support changeront radicalement.
