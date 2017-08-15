@@ -1,5 +1,5 @@
 # Langages
-Le site utilise html5 + css3 pour l'affichage et PHP AVEC mySQL. Malheureusement la version de PHP est la version 4.4.3 qui est obsolète. Pas moyen de passer à la version 5 pour le moment. La version de mySQL est 5.0.77.
+Le site utilise HTML5 + CSS3 pour l'affichage et PHP avec mySQL. Malheureusement la version de PHP est la version 4.4.3 qui est obsolète. Pas moyen de passer à la version 5 pour le moment. La version de mySQL est 5.0.77.
 Je n'utilise pas JavaScript mais cela pourrait venir avec l'utilisation des animations.
 # Style de programmation
 architecture MVC
