@@ -1,5 +1,6 @@
 # Langages
-Le site utilise html5 + css3 pour l'affichage et php4 (+bientôt mySQL). Je n'utilise pas javascript mais cela pourrait venir avec l'utilisation des animations.
+Le site utilise html5 + css3 pour l'affichage et PHP AVEC mySQL. Malheureusement la version de PHP est la version 4.4.3 qui est obsolète. Pas moyen de passer à la version 5 pour le moment. La version de mySQL est 5.0.77.
+Je n'utilise pas JavaScript mais cela pourrait venir avec l'utilisation des animations.
 # Style de programmation
 architecture MVC
 
@@ -7,8 +8,8 @@ Programmation orientée objets
 # Nom des fichiers et dossiers
 Pour éviter les problèmes, les paramètres, nom de fichiers et de dossiers sont en minuscules sans espace ni caractère accentué.
 
-# Hébergement chez free
-Free offre 10 Go pour toutes les pages de mon site
+# Hébergement chez Free
+Free offre 10 Go pour toutes les pages de mon site mais les versions de PHP et mySQL sont obsolètes.
 
 # Formats des fichiers
 ## eDrawing
