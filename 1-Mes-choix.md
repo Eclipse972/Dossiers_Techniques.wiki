@@ -16,6 +16,6 @@ Free offre 10 Go pour toutes les pages de mon site mais les versions de PHP et m
 
 # Formats des fichiers
 ## eDrawing
-Ce format est plus léger que le format SolidWorks. De plus il arrive que je demande de refaire certaines pièces​. Ça évite que la pièce SW soit téléchargée.
+Ce format est plus léger que le format SolidWorks. De plus il arrive que je demande de refaire certaines pièces​. Ça évite que la pièce SW soit téléchargée. la version est la 2012.
 ## png
 C'est un format d'image libre contrairement au jpeg.
