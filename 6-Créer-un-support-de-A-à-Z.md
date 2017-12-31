@@ -18,3 +18,8 @@ Les futures fonctionnalités: diagramme A0 et les classes d'équivalence
 Auparavant les informations relative à chaque support étaient inscrites dans un fichier de configuration.
 Désormais toutes les informations sont stockées dans une base de données.
 Créer un support consiste maintenant à rentrer les informations dans cette base.
+
+La première étape consiste à déclarer le support
+* créer le dossier qui contiendra tous les fichiers
+* dans ce dossier créer les dossiers fichiers et images
+* ajouter le support dans la table support
