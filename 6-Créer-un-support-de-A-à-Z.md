@@ -12,9 +12,7 @@ Pour la version actuelle voici la listes des choses que le site peut gérer:
 * nomenclature
 * les autres pages
 
-Les futures fonctionnalités
-diagramme A0
-les classes d'équivalence
+Les futures fonctionnalités: diagramme A0 et les classes d'équivalence
 
 # Utilisation d'une base de données
 Auparavant les informations relative à chaque support étaient inscrites dans un fichier de configuration.
