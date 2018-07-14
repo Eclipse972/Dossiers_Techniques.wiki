@@ -1,4 +1,1 @@
-Sur ce wiki vous trouverez:
-* la description du code pour le site
-* les informations pour ajouter un nouveau support
-* dansble futur des pages d'administration des supports
+Toute la description de la conception et la structure du site se trouve sur la carte mentale D"ossiers techniques.nm".
